@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmake:*)",
+      "Bash(tree:*)",
+      "Bash(find:*)",
+      "Bash(sudo chown:*)",
+      "Bash(./package_flow_tests:*)",
+      "Bash(./build/package_flow:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,5 @@
+if(EXISTS "/Users/mcsimien/Documents/Claude_Code/track_packages/build/package_flow_tests[1]_tests.cmake")
+  include("/Users/mcsimien/Documents/Claude_Code/track_packages/build/package_flow_tests[1]_tests.cmake")
+else()
+  add_test(package_flow_tests_NOT_BUILT package_flow_tests_NOT_BUILT)
+endif()
