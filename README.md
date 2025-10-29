@@ -1,6 +1,6 @@
 # Package Flow - Package Tracking System
 
-A modern C++23 command-line application for tracking package deliveries with automated notifications and customer interaction features.
+A modern C++20 command-line application for tracking package deliveries with automated notifications and customer interaction features.
 
 ## Features
 
