@@ -41,7 +41,10 @@ private:
     void handle_incorrect_command();
     void handle_monitoring_command();
     void handle_set_interval_command();
+    void handle_archive_command();
+    void handle_followup_reminders_command();
     void show_package_status(const Package& package) const;
+    void show_followup_reminder(const Package& package) const;
 
     // Monitoring thread function
     void monitor_deliveries();

@@ -408,6 +408,30 @@ src/package_manager.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/package_flow_tests.dir/build.make CMakeFiles/package_flow_tests.dir/src/package_manager.cpp.s
 .PHONY : src/package_manager.cpp.s
 
+tests/test_archive_and_followup.o: tests/test_archive_and_followup.cpp.o
+.PHONY : tests/test_archive_and_followup.o
+
+# target to build an object file
+tests/test_archive_and_followup.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/package_flow_tests.dir/build.make CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.o
+.PHONY : tests/test_archive_and_followup.cpp.o
+
+tests/test_archive_and_followup.i: tests/test_archive_and_followup.cpp.i
+.PHONY : tests/test_archive_and_followup.i
+
+# target to preprocess a source file
+tests/test_archive_and_followup.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/package_flow_tests.dir/build.make CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.i
+.PHONY : tests/test_archive_and_followup.cpp.i
+
+tests/test_archive_and_followup.s: tests/test_archive_and_followup.cpp.s
+.PHONY : tests/test_archive_and_followup.s
+
+# target to generate assembly for a file
+tests/test_archive_and_followup.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/package_flow_tests.dir/build.make CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.s
+.PHONY : tests/test_archive_and_followup.cpp.s
+
 tests/test_csv_parser.o: tests/test_csv_parser.cpp.o
 .PHONY : tests/test_csv_parser.o
 
@@ -541,6 +565,9 @@ help:
 	@echo "... src/package_manager.o"
 	@echo "... src/package_manager.i"
 	@echo "... src/package_manager.s"
+	@echo "... tests/test_archive_and_followup.o"
+	@echo "... tests/test_archive_and_followup.i"
+	@echo "... tests/test_archive_and_followup.s"
 	@echo "... tests/test_csv_parser.o"
 	@echo "... tests/test_csv_parser.i"
 	@echo "... tests/test_csv_parser.s"

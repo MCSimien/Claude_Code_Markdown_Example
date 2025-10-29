@@ -13,6 +13,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/Users/mcsimien/Documents/Claude_Code/track_packages/src/email_generator.cpp" "CMakeFiles/package_flow_tests.dir/src/email_generator.cpp.o" "gcc" "CMakeFiles/package_flow_tests.dir/src/email_generator.cpp.o.d"
   "/Users/mcsimien/Documents/Claude_Code/track_packages/src/package.cpp" "CMakeFiles/package_flow_tests.dir/src/package.cpp.o" "gcc" "CMakeFiles/package_flow_tests.dir/src/package.cpp.o.d"
   "/Users/mcsimien/Documents/Claude_Code/track_packages/src/package_manager.cpp" "CMakeFiles/package_flow_tests.dir/src/package_manager.cpp.o" "gcc" "CMakeFiles/package_flow_tests.dir/src/package_manager.cpp.o.d"
+  "/Users/mcsimien/Documents/Claude_Code/track_packages/tests/test_archive_and_followup.cpp" "CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.o" "gcc" "CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.o.d"
   "/Users/mcsimien/Documents/Claude_Code/track_packages/tests/test_csv_parser.cpp" "CMakeFiles/package_flow_tests.dir/tests/test_csv_parser.cpp.o" "gcc" "CMakeFiles/package_flow_tests.dir/tests/test_csv_parser.cpp.o.d"
   "/Users/mcsimien/Documents/Claude_Code/track_packages/tests/test_email_generator.cpp" "CMakeFiles/package_flow_tests.dir/tests/test_email_generator.cpp.o" "gcc" "CMakeFiles/package_flow_tests.dir/tests/test_email_generator.cpp.o.d"
   "/Users/mcsimien/Documents/Claude_Code/track_packages/tests/test_package.cpp" "CMakeFiles/package_flow_tests.dir/tests/test_package.cpp.o" "gcc" "CMakeFiles/package_flow_tests.dir/tests/test_package.cpp.o.d"

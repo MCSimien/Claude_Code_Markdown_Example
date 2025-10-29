@@ -50,6 +50,15 @@ public:
     // Get last error message
     [[nodiscard]] const std::string& get_last_error() const noexcept;
 
+    // Archive received packages to a separate file
+    [[nodiscard]] bool archive_received_packages(const std::filesystem::path& archive_path);
+
+    // Get packages that need follow-up (missing or incorrect)
+    [[nodiscard]] std::vector<Package> get_packages_needing_followup() const;
+
+    // Get reminder count for packages needing follow-up
+    [[nodiscard]] size_t get_followup_count() const;
+
 private:
     std::unique_ptr<ICsvParser> csv_parser_;
     std::filesystem::path csv_path_;

@@ -1,11 +1,6 @@
 ID,Description,Company,CustomerEmail,Status,LastUpdated,Notes
 PKG001,Laptop Computer - Dell XPS 15,TechWorld,john.doe@email.com,Labeled,1698765432,Order confirmed
-PKG002,Wireless Mouse and Keyboard Set,OfficeSupply Co,jane.smith@email.com,InRoute,1698775432,Expected delivery today
-PKG003,USB-C Charging Cable (2-pack),Amazon Basics,bob.jones@email.com,Received,1761671920,Marked as received by customer
-PKG004,"Headphones, Noise Cancelling",AudioTech,alice.wilson@email.com,Labeled,1698795432,
-PKG005,External SSD 1TB,TechWorld,john.doe@email.com,InRoute,1698805432,In local facility
-PKG006,Office Chair - Ergonomic,FurnitureMart,sarah.brown@email.com,Received,1761671920,Marked as received by customer
+PKG005,External SSD 1TB,TechWorld,john.doe@email.com,Incorrect,1761720200,Wrong capacity - ordered 2TB but received 1TB
 PKG007,Standing Desk Converter,FurnitureMart,mike.davis@email.com,Labeled,1698825432,Processing order
 PKG008,"Monitor 27"" 4K",TechWorld,emily.johnson@email.com,Missing,1761671958,Did not arrive at my doorstep
 PKG009,Mechanical Keyboard,GamersParadise,chris.lee@email.com,InRoute,1698845432,Out for delivery
-PKG010,Webcam HD 1080p,OfficeSupply Co,lisa.martinez@email.com,Delivered,1698855432,Left at doorstep

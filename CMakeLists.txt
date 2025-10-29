@@ -47,6 +47,7 @@ add_executable(package_flow_tests
     tests/test_csv_parser.cpp
     tests/test_package_manager.cpp
     tests/test_email_generator.cpp
+    tests/test_archive_and_followup.cpp
     ${SOURCES}
 )
 

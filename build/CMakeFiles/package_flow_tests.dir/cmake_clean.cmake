@@ -9,6 +9,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/package_flow_tests.dir/src/package.cpp.o.d"
   "CMakeFiles/package_flow_tests.dir/src/package_manager.cpp.o"
   "CMakeFiles/package_flow_tests.dir/src/package_manager.cpp.o.d"
+  "CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.o"
+  "CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.o.d"
   "CMakeFiles/package_flow_tests.dir/tests/test_csv_parser.cpp.o"
   "CMakeFiles/package_flow_tests.dir/tests/test_csv_parser.cpp.o.d"
   "CMakeFiles/package_flow_tests.dir/tests/test_email_generator.cpp.o"

@@ -1,5 +1,5 @@
 {
-  "tests": 38,
+  "tests": 44,
   "name": "AllTests",
   "testsuites": [
     {
@@ -213,6 +213,42 @@
           "name": "EmailAddresses",
           "file": "\/Users\/mcsimien\/Documents\/Claude_Code\/track_packages\/tests\/test_email_generator.cpp",
           "line": 114
+        }
+      ]
+    },
+    {
+      "name": "ArchiveAndFollowupTest",
+      "tests": 6,
+      "testsuite": [
+        {
+          "name": "ArchiveReceivedPackages",
+          "file": "\/Users\/mcsimien\/Documents\/Claude_Code\/track_packages\/tests\/test_archive_and_followup.cpp",
+          "line": 39
+        },
+        {
+          "name": "ArchiveNoReceivedPackages",
+          "file": "\/Users\/mcsimien\/Documents\/Claude_Code\/track_packages\/tests\/test_archive_and_followup.cpp",
+          "line": 62
+        },
+        {
+          "name": "GetPackagesNeedingFollowup",
+          "file": "\/Users\/mcsimien\/Documents\/Claude_Code\/track_packages\/tests\/test_archive_and_followup.cpp",
+          "line": 79
+        },
+        {
+          "name": "GetFollowupCount",
+          "file": "\/Users\/mcsimien\/Documents\/Claude_Code\/track_packages\/tests\/test_archive_and_followup.cpp",
+          "line": 98
+        },
+        {
+          "name": "GetFollowupCountNone",
+          "file": "\/Users\/mcsimien\/Documents\/Claude_Code\/track_packages\/tests\/test_archive_and_followup.cpp",
+          "line": 110
+        },
+        {
+          "name": "FollowupOnlyMissingAndIncorrect",
+          "file": "\/Users\/mcsimien\/Documents\/Claude_Code\/track_packages\/tests\/test_archive_and_followup.cpp",
+          "line": 129
         }
       ]
     }

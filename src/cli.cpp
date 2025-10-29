@@ -27,13 +27,21 @@ void CLI::show_menu() const {
     std::cout << "4. Report Incorrect Packages\n";
     std::cout << "5. Start/Stop Delivery Monitoring\n";
     std::cout << "6. Set Monitoring Interval\n";
-    std::cout << "7. Exit\n";
+    std::cout << "7. Archive Received Packages\n";
+    std::cout << "8. View Follow-up Reminders\n";
+    std::cout << "9. Exit\n";
     std::cout << std::string(60, '-') << "\n";
     if (monitoring_active_) {
         std::cout << "Monitoring: ACTIVE (checking every "
                   << check_interval_.count() << " minutes)\n";
     } else {
         std::cout << "Monitoring: INACTIVE\n";
+    }
+
+    // Show follow-up reminders count
+    const auto followup_count = package_manager_->get_followup_count();
+    if (followup_count > 0) {
+        std::cout << "Follow-up Reminders: " << followup_count << " package(s) need attention\n";
     }
     std::cout << std::string(60, '=') << "\n";
 }
@@ -70,7 +78,9 @@ void CLI::run() {
                 case 4: handle_incorrect_command(); break;
                 case 5: handle_monitoring_command(); break;
                 case 6: handle_set_interval_command(); break;
-                case 7:
+                case 7: handle_archive_command(); break;
+                case 8: handle_followup_reminders_command(); break;
+                case 9:
                     std::cout << "Goodbye!\n";
                     running = false;
                     break;
@@ -291,6 +301,88 @@ void CLI::show_package_status(const Package& package) const {
         std::cout << "Notes: " << package.notes << "\n";
     }
     std::cout << std::string(50, '-') << "\n";
+}
+
+void CLI::handle_archive_command() {
+    std::cout << "\n=== Archive Received Packages ===\n";
+
+    // Check if there are any received packages
+    const auto received = package_manager_->get_packages_by_status(PackageStatus::Received);
+
+    if (received.empty()) {
+        std::cout << "No received packages to archive.\n";
+        return;
+    }
+
+    std::cout << "Found " << received.size() << " received package(s):\n";
+    for (const auto& package : received) {
+        std::cout << "  - " << package.id << ": " << package.description << "\n";
+    }
+
+    if (!get_user_confirmation("\nArchive these packages to archived_packages.csv?")) {
+        std::cout << "Archive operation cancelled.\n";
+        return;
+    }
+
+    if (package_manager_->archive_received_packages("../archived_packages.csv")) {
+        std::cout << "Successfully archived " << received.size()
+                  << " package(s) to archived_packages.csv\n";
+        std::cout << "Packages removed from active tracking.\n";
+    } else {
+        std::cout << "Failed to archive packages: "
+                  << package_manager_->get_last_error() << "\n";
+    }
+}
+
+void CLI::handle_followup_reminders_command() {
+    std::cout << "\n=== Follow-up Reminders ===\n";
+
+    const auto followup_packages = package_manager_->get_packages_needing_followup();
+
+    if (followup_packages.empty()) {
+        std::cout << "No packages requiring follow-up. Great job!\n";
+        return;
+    }
+
+    std::cout << "You have " << followup_packages.size()
+              << " package(s) that need follow-up:\n\n";
+
+    for (const auto& package : followup_packages) {
+        show_followup_reminder(package);
+    }
+
+    std::cout << "\nReminder: Follow up with companies on these packages daily.\n";
+}
+
+void CLI::show_followup_reminder(const Package& package) const {
+    std::cout << std::string(60, '*') << "\n";
+    std::cout << "FOLLOW-UP REQUIRED\n";
+    std::cout << std::string(60, '*') << "\n";
+    std::cout << "Package ID: " << package.id << "\n";
+    std::cout << "Description: " << package.description << "\n";
+    std::cout << "Company: " << package.company << "\n";
+    std::cout << "Status: " << to_string(package.status) << "\n";
+
+    // Calculate days since issue reported
+    const auto now = std::chrono::system_clock::now();
+    const auto time_since = std::chrono::duration_cast<std::chrono::hours>(
+        now - package.last_updated);
+    const auto days = time_since.count() / 24;
+
+    std::cout << "Days since reported: " << days << " day(s)\n";
+
+    if (!package.notes.empty()) {
+        std::cout << "Issue Details: " << package.notes << "\n";
+    }
+
+    if (days >= 7) {
+        std::cout << "⚠️  WARNING: This issue is over a week old!\n";
+    } else if (days >= 3) {
+        std::cout << "⚠️  This issue has been pending for " << days << " days\n";
+    }
+
+    std::cout << "Action: Contact " << package.company << " for resolution\n";
+    std::cout << std::string(60, '*') << "\n\n";
 }
 
 bool CLI::get_user_confirmation(std::string_view prompt) {

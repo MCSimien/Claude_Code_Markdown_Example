@@ -128,10 +128,24 @@ CMakeFiles/package_flow_tests.dir/tests/test_email_generator.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/package_flow_tests.dir/tests/test_email_generator.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/mcsimien/Documents/Claude_Code/track_packages/tests/test_email_generator.cpp -o CMakeFiles/package_flow_tests.dir/tests/test_email_generator.cpp.s
 
+CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.o: CMakeFiles/package_flow_tests.dir/flags.make
+CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.o: /Users/mcsimien/Documents/Claude_Code/track_packages/tests/test_archive_and_followup.cpp
+CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.o: CMakeFiles/package_flow_tests.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/mcsimien/Documents/Claude_Code/track_packages/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.o -MF CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.o.d -o CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.o -c /Users/mcsimien/Documents/Claude_Code/track_packages/tests/test_archive_and_followup.cpp
+
+CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/mcsimien/Documents/Claude_Code/track_packages/tests/test_archive_and_followup.cpp > CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.i
+
+CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/mcsimien/Documents/Claude_Code/track_packages/tests/test_archive_and_followup.cpp -o CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.s
+
 CMakeFiles/package_flow_tests.dir/src/package.cpp.o: CMakeFiles/package_flow_tests.dir/flags.make
 CMakeFiles/package_flow_tests.dir/src/package.cpp.o: /Users/mcsimien/Documents/Claude_Code/track_packages/src/package.cpp
 CMakeFiles/package_flow_tests.dir/src/package.cpp.o: CMakeFiles/package_flow_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/mcsimien/Documents/Claude_Code/track_packages/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/package_flow_tests.dir/src/package.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/mcsimien/Documents/Claude_Code/track_packages/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/package_flow_tests.dir/src/package.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/package_flow_tests.dir/src/package.cpp.o -MF CMakeFiles/package_flow_tests.dir/src/package.cpp.o.d -o CMakeFiles/package_flow_tests.dir/src/package.cpp.o -c /Users/mcsimien/Documents/Claude_Code/track_packages/src/package.cpp
 
 CMakeFiles/package_flow_tests.dir/src/package.cpp.i: cmake_force
@@ -145,7 +159,7 @@ CMakeFiles/package_flow_tests.dir/src/package.cpp.s: cmake_force
 CMakeFiles/package_flow_tests.dir/src/csv_parser.cpp.o: CMakeFiles/package_flow_tests.dir/flags.make
 CMakeFiles/package_flow_tests.dir/src/csv_parser.cpp.o: /Users/mcsimien/Documents/Claude_Code/track_packages/src/csv_parser.cpp
 CMakeFiles/package_flow_tests.dir/src/csv_parser.cpp.o: CMakeFiles/package_flow_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/mcsimien/Documents/Claude_Code/track_packages/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/package_flow_tests.dir/src/csv_parser.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/mcsimien/Documents/Claude_Code/track_packages/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/package_flow_tests.dir/src/csv_parser.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/package_flow_tests.dir/src/csv_parser.cpp.o -MF CMakeFiles/package_flow_tests.dir/src/csv_parser.cpp.o.d -o CMakeFiles/package_flow_tests.dir/src/csv_parser.cpp.o -c /Users/mcsimien/Documents/Claude_Code/track_packages/src/csv_parser.cpp
 
 CMakeFiles/package_flow_tests.dir/src/csv_parser.cpp.i: cmake_force
@@ -159,7 +173,7 @@ CMakeFiles/package_flow_tests.dir/src/csv_parser.cpp.s: cmake_force
 CMakeFiles/package_flow_tests.dir/src/package_manager.cpp.o: CMakeFiles/package_flow_tests.dir/flags.make
 CMakeFiles/package_flow_tests.dir/src/package_manager.cpp.o: /Users/mcsimien/Documents/Claude_Code/track_packages/src/package_manager.cpp
 CMakeFiles/package_flow_tests.dir/src/package_manager.cpp.o: CMakeFiles/package_flow_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/mcsimien/Documents/Claude_Code/track_packages/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/package_flow_tests.dir/src/package_manager.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/mcsimien/Documents/Claude_Code/track_packages/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/package_flow_tests.dir/src/package_manager.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/package_flow_tests.dir/src/package_manager.cpp.o -MF CMakeFiles/package_flow_tests.dir/src/package_manager.cpp.o.d -o CMakeFiles/package_flow_tests.dir/src/package_manager.cpp.o -c /Users/mcsimien/Documents/Claude_Code/track_packages/src/package_manager.cpp
 
 CMakeFiles/package_flow_tests.dir/src/package_manager.cpp.i: cmake_force
@@ -173,7 +187,7 @@ CMakeFiles/package_flow_tests.dir/src/package_manager.cpp.s: cmake_force
 CMakeFiles/package_flow_tests.dir/src/email_generator.cpp.o: CMakeFiles/package_flow_tests.dir/flags.make
 CMakeFiles/package_flow_tests.dir/src/email_generator.cpp.o: /Users/mcsimien/Documents/Claude_Code/track_packages/src/email_generator.cpp
 CMakeFiles/package_flow_tests.dir/src/email_generator.cpp.o: CMakeFiles/package_flow_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/mcsimien/Documents/Claude_Code/track_packages/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/package_flow_tests.dir/src/email_generator.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/mcsimien/Documents/Claude_Code/track_packages/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/package_flow_tests.dir/src/email_generator.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/package_flow_tests.dir/src/email_generator.cpp.o -MF CMakeFiles/package_flow_tests.dir/src/email_generator.cpp.o.d -o CMakeFiles/package_flow_tests.dir/src/email_generator.cpp.o -c /Users/mcsimien/Documents/Claude_Code/track_packages/src/email_generator.cpp
 
 CMakeFiles/package_flow_tests.dir/src/email_generator.cpp.i: cmake_force
@@ -187,7 +201,7 @@ CMakeFiles/package_flow_tests.dir/src/email_generator.cpp.s: cmake_force
 CMakeFiles/package_flow_tests.dir/src/cli.cpp.o: CMakeFiles/package_flow_tests.dir/flags.make
 CMakeFiles/package_flow_tests.dir/src/cli.cpp.o: /Users/mcsimien/Documents/Claude_Code/track_packages/src/cli.cpp
 CMakeFiles/package_flow_tests.dir/src/cli.cpp.o: CMakeFiles/package_flow_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/mcsimien/Documents/Claude_Code/track_packages/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/package_flow_tests.dir/src/cli.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/mcsimien/Documents/Claude_Code/track_packages/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/package_flow_tests.dir/src/cli.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/package_flow_tests.dir/src/cli.cpp.o -MF CMakeFiles/package_flow_tests.dir/src/cli.cpp.o.d -o CMakeFiles/package_flow_tests.dir/src/cli.cpp.o -c /Users/mcsimien/Documents/Claude_Code/track_packages/src/cli.cpp
 
 CMakeFiles/package_flow_tests.dir/src/cli.cpp.i: cmake_force
@@ -204,6 +218,7 @@ package_flow_tests_OBJECTS = \
 "CMakeFiles/package_flow_tests.dir/tests/test_csv_parser.cpp.o" \
 "CMakeFiles/package_flow_tests.dir/tests/test_package_manager.cpp.o" \
 "CMakeFiles/package_flow_tests.dir/tests/test_email_generator.cpp.o" \
+"CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.o" \
 "CMakeFiles/package_flow_tests.dir/src/package.cpp.o" \
 "CMakeFiles/package_flow_tests.dir/src/csv_parser.cpp.o" \
 "CMakeFiles/package_flow_tests.dir/src/package_manager.cpp.o" \
@@ -217,6 +232,7 @@ package_flow_tests: CMakeFiles/package_flow_tests.dir/tests/test_package.cpp.o
 package_flow_tests: CMakeFiles/package_flow_tests.dir/tests/test_csv_parser.cpp.o
 package_flow_tests: CMakeFiles/package_flow_tests.dir/tests/test_package_manager.cpp.o
 package_flow_tests: CMakeFiles/package_flow_tests.dir/tests/test_email_generator.cpp.o
+package_flow_tests: CMakeFiles/package_flow_tests.dir/tests/test_archive_and_followup.cpp.o
 package_flow_tests: CMakeFiles/package_flow_tests.dir/src/package.cpp.o
 package_flow_tests: CMakeFiles/package_flow_tests.dir/src/csv_parser.cpp.o
 package_flow_tests: CMakeFiles/package_flow_tests.dir/src/package_manager.cpp.o
@@ -228,7 +244,7 @@ package_flow_tests: lib/libgmock_main.a
 package_flow_tests: lib/libgmock.a
 package_flow_tests: lib/libgtest.a
 package_flow_tests: CMakeFiles/package_flow_tests.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/mcsimien/Documents/Claude_Code/track_packages/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable package_flow_tests"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/mcsimien/Documents/Claude_Code/track_packages/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Linking CXX executable package_flow_tests"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/package_flow_tests.dir/link.txt --verbose=$(VERBOSE)
 	/Applications/CMake.app/Contents/bin/cmake -D TEST_TARGET=package_flow_tests -D TEST_EXECUTABLE=/Users/mcsimien/Documents/Claude_Code/track_packages/build/package_flow_tests -D TEST_EXECUTOR= -D TEST_WORKING_DIR=/Users/mcsimien/Documents/Claude_Code/track_packages/build -D TEST_EXTRA_ARGS= -D TEST_PROPERTIES= -D TEST_PREFIX= -D TEST_SUFFIX= -D TEST_FILTER= -D NO_PRETTY_TYPES=FALSE -D NO_PRETTY_VALUES=FALSE -D TEST_LIST=package_flow_tests_TESTS -D CTEST_FILE=/Users/mcsimien/Documents/Claude_Code/track_packages/build/package_flow_tests[1]_tests.cmake -D TEST_DISCOVERY_TIMEOUT=5 -D TEST_DISCOVERY_EXTRA_ARGS= -D TEST_XML_OUTPUT_DIR= -P /Applications/CMake.app/Contents/share/cmake-4.2/Modules/GoogleTestAddTests.cmake
 

@@ -6,7 +6,12 @@
       "Bash(find:*)",
       "Bash(sudo chown:*)",
       "Bash(./package_flow_tests:*)",
-      "Bash(./build/package_flow:*)"
+      "Bash(./build/package_flow:*)",
+      "Read(//Users/mcsimien/Documents/Claude_Code/**)",
+      "Bash(echo:*)",
+      "Bash(cat:*)",
+      "Bash(chflags:*)",
+      "Bash(chmod:*)"
     ],
     "deny": [],
     "ask": []
